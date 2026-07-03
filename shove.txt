@@ -1,0 +1,11 @@
+Binary file act_comm.o matches
+act_info.c:    case POS_SHOVE:    strcat( buf, " is being shoved around." );	break;
+act_info.c:		case POS_SHOVE:    strcat( buf, " is being shoved around." );	break;
+Binary file act_info.o matches
+act_move.c:      if ( IS_DRUNK( ch, 2 ) && ( ch->position != POS_SHOVE )
+act_move.c:          if ( ch->position == POS_SHOVE )
+act_move.c:	if ( ch->position == POS_SHOVE )
+clans.c:    victim->position = POS_SHOVE;
+mud.h:	  POS_SITTING, POS_FIGHTING, POS_STANDING, POS_MOUNTED, POS_SHOVE, POS_DRAG
+player.c:    case POS_SHOVE:
+space.c:      if ( IS_DRUNK( ch, 2 ) && ( ch->position != POS_SHOVE )
